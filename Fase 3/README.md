@@ -1,4 +1,4 @@
-# Entregas Fase 3 — Capstone Easy Office (Equipo 11)
+# Entregas Fase 3 — Capstone Easy Office (Equipo 11 - JCN)
 
 Presentación final del Proyecto APT ante la comisión (10 minutos, en español), con su documentación, las evidencias de pruebas y el código del MVP.
 
@@ -10,7 +10,7 @@ Presentación final del Proyecto APT ante la comisión (10 minutos, en español)
 
 | Archivo | Contenido |
 | :--- | :--- |
-| `Presentacion_Final_EasyOffice.pptx` / `.pdf` | Presentación final de 12 diapositivas (~12 minutos, con video de demostración): problema, objetivos, metodología, solución, arquitectura, modelo de datos, caso de uso, demostración, pruebas y conclusiones; más 9 anexos técnicos y legales (arquitectura, Firebase, verificación, pagos, roles, auditoría, riesgo, leyes y estado actual). |
+| `Presentacion_Final_EasyOffice.pptx` / `.pdf` | Presentación final de 12 diapositivas (~10 minutos, con video de demostración): problema, objetivos, metodología, solución, arquitectura, modelo de datos, caso de uso, demostración, pruebas y conclusiones; más 9 anexos técnicos y legales (arquitectura, Firebase, verificación, pagos, roles, auditoría, riesgo, leyes y estado actual). |
 | `Informe_Pruebas_EasyOffice.docx` | Plan e informe de pruebas: 19 casos, resultados de dos ejecuciones, defectos encontrados y mejoras aplicadas. |
 
 ### Entregables individuales
